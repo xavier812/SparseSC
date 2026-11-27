@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3fdc664a-c1c8-47f0-8d77-8e0679e53c82}</ProjectGuid>
+    <ProjectHome />
+    <StartupFile>
+    </StartupFile>
+    <SearchPath>..\</SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <ProjectTypeGuids>{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <LaunchProvider>Standard Python launcher</LaunchProvider>
+    <InterpreterId />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'" />
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'" />
+  <PropertyGroup>
+    <VisualStudioVersion Condition=" '$(VisualStudioVersion)' == '' ">10.0</VisualStudioVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="cli\daemon.py" />
+    <Compile Include="cli\daemon_process.py" />
+    <Compile Include="cli\scgrad.py" />
+    <Compile Include="cli\stt.py" />
+    <Compile Include="cli\__init__.py" />
+    <Compile Include="cross_validation.py" />
+    <Compile Include="estimate_effects.py" />
+    <Compile Include="fit.py" />
+    <Compile Include="fit_ct.py" />
+    <Compile Include="fit_fold.py" />
+    <Compile Include="fit_loo.py" />
+    <Compile Include="fit_fast.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="optimizers\cd_line_search.py" />
+    <Compile Include="optimizers\simplex_step.py" />
+    <Compile Include="optimizers\__init__.py" />
+    <Compile Include="tensor.py" />
+    <Compile Include="utils\AzureBatch\aggregate_results.py" />
+    <Compile Include="utils\AzureBatch\azure_batch_client.py" />
+    <Compile Include="utils\AzureBatch\BatchConfig.py" />
+    <Compile Include="utils\AzureBatch\constants.py" />
+    <Compile Include="utils\AzureBatch\gradient_batch_client.py" />
+    <Compile Include="utils\AzureBatch\__init__.py" />
+    <Compile Include="utils\batch_gradient.py" />
+    <Compile Include="utils\local_grad_daemon.py" />
+    <Compile Include="utils\match_space.py" />
+    <Compile Include="utils\metrics_utils.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="utils\ols_model.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="utils\penalty_utils.py" />
+    <Compile Include="utils\print_progress.py" />
+    <Compile Include="utils\sub_matrix_inverse.py" />
+    <Compile Include="utils\warnings.py" />
+    <Compile Include="utils\__init__.py" />
+    <Compile Include="weights.py" />
+    <Compile Include="__init__.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="cli\" />
+    <Folder Include="optimizers" />
+    <Folder Include="utils" />
+    <Folder Include="utils\AzureBatch\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>
